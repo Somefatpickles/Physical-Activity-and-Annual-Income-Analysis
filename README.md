@@ -4,7 +4,7 @@
 
 This capstone project investigates the relationship between physical activity levels and annual income using exploratory data analysis and statistical methods. The goal is to determine whether meaningful patterns exist between lifestyle activity indicators and income classification, and to evaluate the strength of any observable relationship.
 
-This project was completed as the culminating requirement for the Bachelor of Science in Data Analytics program.
+This project was completed as the culminating requirement for the Bachelor of Science in Data Analytics program at Western Governors University.
 
 ---
 
